@@ -39,4 +39,6 @@ yt-dlp \
 "https://vod-adaptive-ak.vimeocdn.com/exp=1798671460~acl=%2F24c7asdasd-asdas-123a-951a-s2d1a2s3da%2Asdasd%33fyjuyk156k51t5gs56rg56areg15t6h56tjhyt5j1ty56j1ty5%2F%2A~hmac=rgerg23re1g56a1th1rt1gargf1reg1rth651bsar6g15ae1gaegerg65er1g5er/2a3sd3-asds-dasdc-32b3-56wef156ewef/psid=r1g2e3rg2a3r1greg6gre89ga1er98ga1ergaer651aer5aerg/v2/playlist/av/a3s2d13a/avf/a3s2d1a/media.m3u8?pathsig=as321das~asdsade1ff165fgre1g56reg1ae2r3g1re23g2earg1&qsr=1&r=3as2d1as2d13as%3D&st=video"
 ```
 
+The last line, is the full url of that master playlist.  
+
 Chinese AI to the resque. Claude refused to help.
