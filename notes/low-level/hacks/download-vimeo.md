@@ -21,6 +21,7 @@ Create a CLI command, with all the headers added. Execute, wait till it download
 
 ```
 yt-dlp \
+-o "filename.mp4" \
 --add-header "accept: */*" \
 --add-header "accept-language: en-US,en;q=0.9" \
 --add-header "cache-control: no-cache" \
